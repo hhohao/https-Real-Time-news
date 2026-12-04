@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>热点速览 - 全网热点聚合</title>
+  <meta name="description" content="实时热点资讯聚合站，轻量、快速、持续更新。覆盖综合、科技、社会、网络热点。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['-apple-system', 'BlinkMacSystemFont', '"PingFang SC"', '"Microsoft YaHei"', 'sans-serif'],
+            },
+          },
+        },
+      };
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">火</span>
+        <span id="siteName">热点速览</span>
+      </a>
+      <span class="subtitle" id="siteDesc">全网热点聚合 · 轻量资讯站</span>
+      <div class="update-bar">
+        <span class="dot"></span>
+        最近更新：<span id="updatedAt">加载中…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">热点排行榜</h2>
+      </div>
+      <div id="ranking" class="rank-grid">
+        <p class="loading">正在加载榜单…</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">最新资讯</h2>
+        <div id="filters" class="filters"></div>
+      </div>
+      <div id="cards" class="card-grid">
+        <p class="loading">正在加载资讯…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>热点速览 · 轻量热点资讯站　|　内容来自公开权威资讯，均已二次改写并标注来源</p>
+      <p>本站仅作信息聚合展示，不传播谣言与违规内容 · 静态站点，持续自动更新</p>
+    </div>
+  </footer>
+
+  <script src="data/hotlist.js"></script>
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

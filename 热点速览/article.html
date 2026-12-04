@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>文章详情 - 热点速览</title>
+  <meta name="description" content="热点资讯详情，内容来自公开权威资讯，二次改写并标注来源。" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['-apple-system', 'BlinkMacSystemFont', '"PingFang SC"', '"Microsoft YaHei"', 'sans-serif'],
+            },
+          },
+        },
+      };
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">火</span>
+        <span id="siteName">热点速览</span>
+      </a>
+      <span class="subtitle" id="siteDesc">全网热点聚合 · 轻量资讯站</span>
+      <div class="update-bar">
+        <span class="dot"></span>
+        最近更新：<span id="updatedAt">加载中…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="crumb">
+      <a href="index.html">首页</a>　/　<span id="crumbCat">资讯详情</span>
+    </nav>
+
+    <article class="article-wrap">
+      <h1 class="article-title" id="articleTitle">加载中…</h1>
+      <div class="article-meta" id="articleMeta"></div>
+      <div class="article-body" id="articleBody">
+        <p class="loading">正文加载中…</p>
+      </div>
+    </article>
+
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">相关推荐</h2>
+      </div>
+      <div id="related" class="related-list">
+        <p class="loading">加载中…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>热点速览 · 轻量热点资讯站　|　内容来自公开权威资讯，均已二次改写并标注来源</p>
+      <p>本站仅作信息聚合展示，不传播谣言与违规内容 · 静态站点，持续自动更新</p>
+    </div>
+  </footer>
+
+  <script src="data/hotlist.js"></script>
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/article.js"></script>
+</body>
+</html>
